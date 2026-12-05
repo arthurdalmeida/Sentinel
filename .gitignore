@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Logs sinteticos para testes
+!data/auth_sample.log
