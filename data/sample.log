@@ -1,0 +1,6 @@
+2026-12-18 10:00:00 INFO Login successful user=arthur ip=192.168.1.10
+2026-12-18 10:01:00 WARNING Login failed user=pedro ip=192.168.1.20
+2026-12-18 10:02:00 INFO Login successful user=pedro ip=192.168.1.20
+2026-12-18 10:03:01 WARNING Login failed user=admin ip=192.168.1.99
+2026-12-18 10:03:02 WARNING Login failed user=admin ip=192.168.1.99
+2026-12-18 10:03:03 WARNING Login failed user=admin ip=192.168.1.99
