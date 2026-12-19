@@ -227,3 +227,6 @@ __marimo__/
 
 # Logs sinteticos para testes
 !data/auth_sample.log
+
+# Exercitando antes de implementar
+playground/
