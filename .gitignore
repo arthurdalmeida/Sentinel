@@ -227,6 +227,8 @@ __marimo__/
 
 # Logs sinteticos para testes
 !data/auth_sample.log
+*.log
+!data/ssh_sample.log
 
 # Exercitando antes de implementar
 playground/
